@@ -1,0 +1,25 @@
+# Virtual environments & Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# dbt artifacts & dependencies
+target/
+dbt_packages/
+logs/
+
+# Sensitive credentials & local config
+*.json
+*.pem
+*.key
+.env
+.env.*
+profiles.yml
+
+# OS & editor files
+.DS_Store
+Thumbs.db
