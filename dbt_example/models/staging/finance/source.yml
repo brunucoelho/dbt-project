@@ -1,0 +1,67 @@
+version: 2
+
+sources:
+  - name: finance
+    description: "Dados brutos do sistema financeiro da empresa"
+    schema: data_set_financial
+    loader: bigquery
+    loaded_at_field: data_carga
+
+    tables:
+      - name: dados_financeiros
+        description: "Tabela com os lancamentos financeiros da empresa"
+        columns:
+          - name: nome
+            description: "Nome do lancamento"
+            type: string
+          - name: data
+            description: "Data do lancamento"
+            type: date
+          - name: valor
+            description: "Valor do lancamento"
+            type: decimal
+          - name: status
+            description: "Status do lancamento"
+            type: string
+          - name: banco
+            description: "Banco do lancamento"
+            type: string
+          - name: destino
+            description: "Destino do lancamento"
+            type: string
+          - name: responsavel
+            description: "Responsavel do lancamento"
+            type: string
+          - name: tipo
+            description: "Tipo do lancamento"
+            type: string
+          - name: valor_real
+            description: "Valor real do lancamento"
+            type: decimal
+          - name: categoria
+            description: "Categoria do lancamento"
+            type: string
+          - name: mes
+            description: "Mes do lancamento"
+            type: integer
+          - name: destino
+            description: "Destino do lancamento"
+            type: string
+          - name: responsavel
+            description: "Responsavel do lancamento"
+            type: string
+          - name: tipo
+            description: "Tipo do lancamento"
+            type: string
+          - name: valor_real
+            description: "Valor real do lancamento"
+            type: decimal
+          - name: categoria
+            description: "Categoria do lancamento"
+            type: string
+          - name: mes
+            description: "Mes do lancamento"
+          - name: id
+            description: "ID do lancamento"
+            tests:
+              - not_null:
