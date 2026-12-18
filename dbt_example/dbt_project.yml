@@ -36,3 +36,13 @@ models:
       +schema: marts
       +materialized: table
       tags: ["marts"]
+
+seeds:
+  dbt_example:
+    +schema: seeds
+    tags: ["seeds"]
+
+snapshots:
+  dbt_example:
+    +schema: snapshots
+    tags: ["snapshots"]
