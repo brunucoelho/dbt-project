@@ -43,25 +43,7 @@ sources:
             type: string
           - name: mes
             description: "Mes do lancamento"
-            type: integer
-          - name: destino
-            description: "Destino do lancamento"
-            type: string
-          - name: responsavel
-            description: "Responsavel do lancamento"
-            type: string
-          - name: tipo
-            description: "Tipo do lancamento"
-            type: string
-          - name: valor_real
-            description: "Valor real do lancamento"
-            type: decimal
-          - name: categoria
-            description: "Categoria do lancamento"
-            type: string
-          - name: mes
-            description: "Mes do lancamento"
           - name: id
             description: "ID do lancamento"
             tests:
-              - not_null:
+              - not_null
